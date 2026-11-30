@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bodapaulayvicent2027",
+  "main": "functions/api/submit.js",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "."
+  }
+}
